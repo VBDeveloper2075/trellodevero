@@ -49,6 +49,27 @@ body {
   max-width: 42rem;
 }
 
+.board-status {
+  margin: 0 0 0.75rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: 8px;
+  font-size: 0.88rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.board-status--error {
+  border-color: #e07a5f;
+  background: #fff4f0;
+  color: #6b2f24;
+}
+
+.board-status--live {
+  border-color: #95d5b2;
+  background: var(--accent-soft);
+  color: #1b4332;
+}
+
 .board-wrap {
   overflow-x: auto;
   padding-bottom: 0.5rem;
